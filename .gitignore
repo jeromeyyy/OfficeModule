@@ -1,12 +1,11 @@
-
 # Python
-.venv/
+venv/
+*.pt
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .env
-.DS_Store
 
 # Node.js
 node_modules/
@@ -18,7 +17,6 @@ dashboard/.env*
 test_videos/
 
 # OS files
+.DS_Store
 Thumbs.db
-ehthumbs.db
 Desktop.ini
-test_videos/
